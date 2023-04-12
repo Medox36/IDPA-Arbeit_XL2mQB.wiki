@@ -45,6 +45,7 @@ org.jfxtras:jmetro:11.6.16
 
 # SLF4J
 ## slf4j-nop
+org.slf4j:slf4j-nop:2.0.5  
 > GroupId: org.slf4j  
 > Artifact: slf4j-nop  
 > Version: 2.0.5  
