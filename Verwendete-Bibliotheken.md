@@ -21,7 +21,7 @@ org.openjfx:javafx-controls:win:19.0.2.1
 > Licence: GPL v2.0 with CLASSPATH Exception  
 
 # Apache
-## Apache POI ooxml 
+## Apache POI OOXML 
 org.apache.poi:poi-ooxml:5.2.3  
 > GroupId: org.apache.poi  
 > Artifact: poi-ooxml  
