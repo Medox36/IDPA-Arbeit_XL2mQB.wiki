@@ -2,7 +2,7 @@
 Rufen Sie folgenen Link auf: https://github.com/Medox36/IDPA-Arbeit_XL2mQB/releases/download/v1.0.0.0/XL2mQB_SetUp.exe  
 Direkt danach beginnt der Download.  
   
-![grafik](https://user-images.githubusercontent.com/76162478/236701248-c7fcf99a-f881-4d39-aa74-9d31ac6091bf.png)
+![236701248-c7fcf99a-f881-4d39-aa74-9d31ac6091bf](https://user-images.githubusercontent.com/76162478/236703632-b259e865-9b33-444c-b157-d7824a7be018.png)
 
 # Schritt 2  
 Da die Datei nicht bei Microsoft registriert ist erscheint eine Warnung.  
